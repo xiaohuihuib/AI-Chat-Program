@@ -97,7 +97,7 @@ AI Chat是一款功能丰富的AI对话聊天程序，基于PyQt6开发，提供
 
 ## 许可证
 
-MIT License
+GNU General Public License v3.0
 
 ## 联系方式
 
